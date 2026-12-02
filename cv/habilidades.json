@@ -1,0 +1,19 @@
+{
+  "grupos": [
+    {
+      "nombre": "Datos",
+      "color": "#2f81f7",
+      "items": ["SQL Server", "MySQL", {"nombre": "PostgreSQL", "aprendiendo": true}, "pandas", "Excel"]
+    },
+    {
+      "nombre": "BI",
+      "color": "#d29922",
+      "items": ["Power BI", "Power Query", "DAX"]
+    },
+    {
+      "nombre": "Automatización",
+      "color": "#3fb950",
+      "items": ["Python", "Power Automate", "AutoHotkey", "Playwright"]
+    }
+  ]
+}

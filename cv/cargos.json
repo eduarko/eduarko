@@ -1,0 +1,9 @@
+{
+  "rubro": "Logística",
+  "trayectoria": [
+    {"texto": "Asist. de producción/compras"},
+    {"texto": "Auxiliar logístico"},
+    {"texto": "Asist. planificación de despacho"},
+    {"texto": "Asist. planificación de ecommerce", "actual": true}
+  ]
+}

@@ -18,7 +18,7 @@ RAIZ = Path(__file__).parent
 CARPETA_CV = RAIZ / "cv"
 ARCHIVO_SALIDA = RAIZ / "assets" / "banner_cv.svg"
 
-ARCHIVOS_ORIGEN = ["perfil.json", "experiencia.json", "habilidades.json", "cargos.json"]
+ARCHIVOS_ORIGEN = ["perfil.json", "educacion.json", "habilidades.json", "cargos.json"]
 
 DURACION_CICLO = 16          # segundos que dura una vuelta completa de la animación
 FUENTE = "Segoe UI, Helvetica, Arial, sans-serif"
@@ -66,7 +66,7 @@ def texto(x, y, contenido, tamano=12, color=TEXTO, peso="400", ancla="start", fu
 # =====================================================================
 
 perfil = leer("perfil.json")
-experiencia = leer("experiencia.json")
+educacion = leer("educacion.json")
 habilidades = leer("habilidades.json")
 cargos = leer("cargos.json")
 
@@ -96,8 +96,8 @@ panel.append(con_aparicion(0.08,
 y_tarjetas = y + 82
 ancho_tarjeta, separacion = 132, 13
 indicadores = [
-    (cargos["ciclo"], "Estudios en curso"),
-    (experiencia["rubro"], "Rubro de trabajo"),
+    (educacion["ciclo"], "Desarrollo de software"),
+    (cargos["rubro"], "Rubro de trabajo"),
     (str(total_herramientas), "Herramientas"),
 ]
 for i, (valor, etiqueta) in enumerate(indicadores):
@@ -152,7 +152,7 @@ y += 14
 panel.append(con_aparicion(0.62, texto(INTERIOR_X, y, "Trayectoria", 12, TEXTO_SUAVE, "700")))
 y_linea = y + 28
 
-pasos = experiencia["trayectoria"]
+pasos = cargos["trayectoria"]
 espacio = INTERIOR_ANCHO / len(pasos)
 ultima_linea_y = y_linea
 

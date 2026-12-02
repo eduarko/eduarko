@@ -18,7 +18,7 @@ RAIZ = Path(__file__).parent
 CARPETA_CV = RAIZ / "cv"
 ARCHIVO_SALIDA = RAIZ / "assets" / "banner_cv.svg"
 
-ARCHIVOS_ORIGEN = ["perfil.json", "experiencia.json", "habilidades.json", "cargos.json"]
+ARCHIVOS_ORIGEN = ["perfil.json", "experiencia.json", "habilidades.json", "educacion.json"]
 
 DURACION_CICLO = 16          # segundos que dura una vuelta completa de la animación
 FUENTE = "Segoe UI, Helvetica, Arial, sans-serif"
@@ -68,7 +68,7 @@ def texto(x, y, contenido, tamano=12, color=TEXTO, peso="400", ancla="start", fu
 perfil = leer("perfil.json")
 experiencia = leer("experiencia.json")
 habilidades = leer("habilidades.json")
-cargos = leer("cargos.json")
+educacion = leer("educacion.json")
 
 # Contamos las herramientas que ya dominas (las "aprendiendo" no se cuentan)
 total_herramientas = 0
@@ -195,7 +195,7 @@ y_primer_archivo = centro - bloque / 2
 
 NODO_X, NODO_ANCHO = 250, 100
 
-izquierda.append(texto(30, y_primer_archivo - 14, "cv/  ·  datos de origen", 11, TEXTO_SUAVE, "700"))
+izquierda.append(texto(30, y_primer_archivo - 14, "cv/datos de origen", 11, TEXTO_SUAVE, "700"))
 
 for i, nombre_archivo in enumerate(ARCHIVOS_ORIGEN):
     ya = y_primer_archivo + i * (ALTO_ARCHIVO + SEP_ARCHIVO)
@@ -231,7 +231,7 @@ izquierda.append(
 y_nota = y_primer_archivo + bloque + 34
 izquierda.append(
     f'<circle cx="38" cy="{y_nota - 4:.1f}" r="4" fill="{VERDE}"><animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/></circle>'
-    + texto(50, y_nota, "se regenera al editar los datos", 12, TEXTO_SUAVE)
+    + texto(50, y_nota, "Cargando...", 12, TEXTO_SUAVE)
 )
 
 

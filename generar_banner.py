@@ -18,7 +18,7 @@ RAIZ = Path(__file__).parent
 CARPETA_CV = RAIZ / "cv"
 ARCHIVO_SALIDA = RAIZ / "assets" / "banner_cv.svg"
 
-ARCHIVOS_ORIGEN = ["perfil.json", "experiencia.json", "habilidades.json", "educacion.json"]
+ARCHIVOS_ORIGEN = ["perfil.json", "experiencia.json", "habilidades.json", "cargos.json"]
 
 DURACION_CICLO = 16          # segundos que dura una vuelta completa de la animación
 FUENTE = "Segoe UI, Helvetica, Arial, sans-serif"
@@ -68,7 +68,7 @@ def texto(x, y, contenido, tamano=12, color=TEXTO, peso="400", ancla="start", fu
 perfil = leer("perfil.json")
 experiencia = leer("experiencia.json")
 habilidades = leer("habilidades.json")
-educacion = leer("educacion.json")
+cargos = leer("cargos.json")
 
 # Contamos las herramientas que ya dominas (las "aprendiendo" no se cuentan)
 total_herramientas = 0
@@ -96,7 +96,7 @@ panel.append(con_aparicion(0.08,
 y_tarjetas = y + 82
 ancho_tarjeta, separacion = 132, 13
 indicadores = [
-    (educacion["ciclo"], "Estudios en curso"),
+    (cargos["ciclo"], "Estudios en curso"),
     (experiencia["rubro"], "Rubro de trabajo"),
     (str(total_herramientas), "Herramientas"),
 ]
